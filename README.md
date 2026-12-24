@@ -88,7 +88,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone and install
 git clone https://github.com/paiml/huggingface-fine-tuning.git
-cd hf-finetuning
+cd huggingface-fine-tuning
 uv sync --all-extras
 ```
 
@@ -96,7 +96,7 @@ uv sync --all-extras
 
 ```bash
 git clone https://github.com/paiml/huggingface-fine-tuning.git
-cd hf-finetuning
+cd huggingface-fine-tuning
 python -m venv .venv
 source .venv/bin/activate
 pip install -r examples/requirements.txt
