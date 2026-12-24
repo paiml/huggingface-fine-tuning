@@ -50,7 +50,7 @@ Learn to fine-tune transformer models using the Hugging Face ecosystem. This cou
 
 ```bash
 # Clone and install
-git clone https://github.com/alfredodeza/hf-finetuning.git && cd hf-finetuning
+git clone https://github.com/paiml/huggingface-fine-tuning.git && cd huggingface-fine-tuning
 uv sync --all-extras
 
 # Run the interactive demo
@@ -87,16 +87,16 @@ Click the badge above — Python and all dependencies are pre-configured.
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone and install
-git clone https://github.com/alfredodeza/hf-finetuning.git
-cd hf-finetuning
+git clone https://github.com/paiml/huggingface-fine-tuning.git
+cd huggingface-fine-tuning
 uv sync --all-extras
 ```
 
 ### Option 3: Traditional pip
 
 ```bash
-git clone https://github.com/alfredodeza/hf-finetuning.git
-cd hf-finetuning
+git clone https://github.com/paiml/huggingface-fine-tuning.git
+cd huggingface-fine-tuning
 python -m venv .venv
 source .venv/bin/activate
 pip install -r examples/requirements.txt
